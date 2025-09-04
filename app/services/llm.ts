@@ -1,10 +1,12 @@
 import OpenAI from 'openai';
 
-const openai = new OpenAI({
-  apiKey: process.env.OPENROUTER_API_KEY,
-  baseURL: "https://openrouter.ai/api/v1",
-  dangerouslyAllowBrowser: true,
-});
+function getOpenAIClient() {
+  return new OpenAI({
+    apiKey: process.env.OPENROUTER_API_KEY || 'dummy-key-for-build',
+    baseURL: "https://openrouter.ai/api/v1",
+    dangerouslyAllowBrowser: true,
+  });
+}
 
 export interface RemixPrompt {
   content: string;
@@ -65,6 +67,7 @@ OUTPUT ONLY THE REMIXED CONTENT - NO EXPLANATIONS OR METADATA.
 `;
 
   try {
+    const openai = getOpenAIClient();
     const response = await openai.chat.completions.create({
       model: 'google/gemini-2.0-flash-001',
       messages: [
