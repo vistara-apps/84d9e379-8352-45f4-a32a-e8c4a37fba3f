@@ -1,0 +1,14 @@
+{
+  "name": "ContentSynth AI",
+  "description": "ContentSynth AI is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://84d9e379-8352-45f4-a32a-e8c4a37fba3f.vistara.dev",
+  "properties": {
+    "app": {
+      "name": "ContentSynth AI",
+      "description": "ContentSynth AI is a Base Mini App built with Zara.",
+      "url": "https://84d9e379-8352-45f4-a32a-e8c4a37fba3f.vistara.dev",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}

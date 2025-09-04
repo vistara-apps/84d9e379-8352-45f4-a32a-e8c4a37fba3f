@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "ContentSynth AI",
+    "subtitle": "Built with Zara",
+    "description": "ContentSynth AI is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://84d9e379835245f4a32ae8c4a37fba3f-4hd7-eoqa4eyw7-vistara.vercel.app",
+    "splashImageUrl": "https://84d9e379835245f4a32ae8c4a37fba3f-4hd7-eoqa4eyw7-vistara.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://84d9e379835245f4a32ae8c4a37fba3f-4hd7-eoqa4eyw7-vistara.vercel.app/image.png",
+    "tagline": "ContentSynth AI",
+    "screenshotUrls": [
+      "https://84d9e379835245f4a32ae8c4a37fba3f-4hd7-eoqa4eyw7-vistara.vercel.app/screenshot.png",
+      "https://84d9e379835245f4a32ae8c4a37fba3f-4hd7-eoqa4eyw7-vistara.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://84d9e379835245f4a32ae8c4a37fba3f-4hd7-eoqa4eyw7-vistara.vercel.app/api/webhook"
+  }
+}
